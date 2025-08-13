@@ -1,0 +1,29 @@
+# This .gitignore file is specific to Unity projects.
+# It should be placed in the root of your project directory.
+
+# Libraries
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+
+# Packages
+Packages/
+# Except for the manifest and lock files
+!Packages/manifest.json
+!Packages/packages-lock.json
+
+# Visual Studio files
+.vs/
+*.csproj
+*.sln
+*.suo
+
+# Mac
+.DS_Store
+*.orig
+
+# Memory dumps
+*.dmp
